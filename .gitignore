@@ -1,0 +1,15 @@
+# Mac OS
+*.DS_Store
+
+# Python
+.venv/
+
+# PyInstaller & Build Files:
+build/
+dist/
+*.spec
+*.zip
+*.app
+
+# Security
+.env
